@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Monogame project2", "Monogame project2.csproj", "{150CE2BB-4DDB-4CA5-AF6D-78AAD03E725E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{150CE2BB-4DDB-4CA5-AF6D-78AAD03E725E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{150CE2BB-4DDB-4CA5-AF6D-78AAD03E725E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{150CE2BB-4DDB-4CA5-AF6D-78AAD03E725E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{150CE2BB-4DDB-4CA5-AF6D-78AAD03E725E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {140D13B4-44A9-48BD-9D79-145FE78E1D2D}
+	EndGlobalSection
+EndGlobal
